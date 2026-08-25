@@ -95,6 +95,27 @@ When flashing firmware via the Arduino IDE, install the following libraries:
 ### Simulation in *Wokwi*
 The project is fully debugged and tested in the Wokwi online simulator. To run it, copy the diagram.json file and sketch.ino source code into your Wokwi project. But BLE connection doesn't work in Wokwi!
 
+<img width="300" height="200" alt="Screenshot 2026-08-25 at 19 54 52" src="https://github.com/user-attachments/assets/274825b6-3bc7-4aa8-bf88-4336064da508" />
+OFF
+
+<img width="300" height="200" alt="Screenshot 2026-08-26 at 00 28 41" src="https://github.com/user-attachments/assets/6a5bd595-1fd0-4a49-8392-d4a07cbcdd78" />
+ON
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Author: Roman Zhukov
 
 
