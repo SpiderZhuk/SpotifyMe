@@ -98,10 +98,15 @@ The project is fully debugged and tested in the Wokwi online simulator. To run i
 ## Installation and firmware instructions
 
 1. Clone the repository to your computer:
-   
+   $ git clone https://github.com/SpiderZhuk/SpotifyMe.git
+2. Open the project in Arduino IDE
+3. In the Settings window add the link for the ESP32 boards:
+   https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+4. Open the Boards Manager (Tools -> Board -> Boards Manager), find ESP32 and install it
+5. Install all the libraries (I wrote it above)
+6. Select the ESP32 Dev Module Board, connect the microcontroller via USB and click Upload
 
-
-
+---
 
 <img width="250" height="150" alt="Screenshot 2026-08-25 at 19 54 52" src="https://github.com/user-attachments/assets/274825b6-3bc7-4aa8-bf88-4336064da508" />
 OFF
@@ -110,24 +115,6 @@ OFF
 ON
 <img width="250" height="150" alt="Screenshot 2026-08-26 at 00 34 54" src="https://github.com/user-attachments/assets/c52df366-96a4-497f-964c-9396a8eed4e0" />
 Pause
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 Author: Roman Zhukov
 
