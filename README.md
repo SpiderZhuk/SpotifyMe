@@ -98,8 +98,20 @@ The project is fully debugged and tested in the Wokwi online simulator. To run i
 <img width="300" height="200" alt="Screenshot 2026-08-25 at 19 54 52" src="https://github.com/user-attachments/assets/274825b6-3bc7-4aa8-bf88-4336064da508" />
 OFF
 
-<img width="300" height="200" alt="Screenshot 2026-08-26 at 00 28 41" src="https://github.com/user-attachments/assets/6a5bd595-1fd0-4a49-8392-d4a07cbcdd78" />
+<img width="300" height="200" alt="Screenshot 2026-08-26 at 00 33 05" src="https://github.com/user-attachments/assets/9903f293-7152-440d-90a8-bcd8b50c8695" />
 ON
+
+
+
+
+
+
+
+<img width="300" height="200" alt="Screenshot 2026-08-26 at 00 34 54" src="https://github.com/user-attachments/assets/c52df366-96a4-497f-964c-9396a8eed4e0" />
+Pause
+
+
+
 
 
 
